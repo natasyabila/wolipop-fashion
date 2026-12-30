@@ -1,0 +1,3 @@
+Taruh file ini di sini:
+  index/embeddings_chunks.npz
+Kalau tidak ada, app menghitung embedding saat pertama dijalankan (lebih lambat, butuh unduh model).
